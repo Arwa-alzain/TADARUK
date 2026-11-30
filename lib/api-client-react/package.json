@@ -1,0 +1,19 @@
+{
+  "name": "@workspace/api-client-react",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --build --force"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "catalog:",
+    "@workspace/ticket-linking": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}
